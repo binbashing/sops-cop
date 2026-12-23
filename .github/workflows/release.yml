@@ -85,7 +85,7 @@ jobs:
           shasum -a 256 sops-cop_* > checksums.txt
 
       - name: Create GitHub release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: |
             dist/sops-cop_*
